@@ -120,8 +120,8 @@ const mini=(ch,c)=>{const g=glyph(ch);return`<svg class="g" viewBox="-2 0 104 ${
 const BIG={lamb:1,fox:1,peng:1},U=(n,c='')=>`<svg class="${c}" viewBox="0 0 ${BIG[n]?'120 140':'60 60'}" aria-hidden="true"><use href="#${n}"/></svg>`;
 const NM='기역 니은 디귿 리을 미음 비읍 시옷 이응 지읒 치읓 키읔 티읕 피읖 히읗'.split(' '),VN='아야어여오요우유으이';
 const T=a=>a.map(t=>({t})),TP=a=>a.map(([t,p])=>({t,p}));
-const EP=[{n:1,t:'도와줘서 고마워',v:'pQ6UNqdA4Mc'},{n:2,t:'어디 있니?',v:'Vo0AaWzL_F8'},{n:3,t:'배고파요!',v:'ttDpEs_vlE0'}];
-const STORY=[['우산','umb',1],['고마워.','',1],['please','',1,1],['개구리','',2],['어디 있니?','',2],['here','',2,1],['딸기','berry',3],['배고파요.','',3],['yes','',3,1]].map(([t,p,e,en])=>({t,p,e,en}));
+const EP=[{n:1,t:'도와줘서 고마워',v:'pQ6UNqdA4Mc'},{n:2,t:'어디 있니?',v:'Vo0AaWzL_F8'},{n:3,t:'배고파요!',v:'ttDpEs_vlE0'},{n:4,t:'추워요!',v:'pe0xyTALVk4'}];
+const STORY=[['우산','umb',1],['고마워.','',1],['please','',1,1],['개구리','',2],['어디 있니?','',2],['here','',2,1],['딸기','berry',3],['배고파요.','',3],['yes','',3,1],['모자','hat',4],['추워요.','',4],['hat','hat',4,1]].map(([t,p,e,en])=>({t,p,e,en}));
 const S={story:{k:1,c:1,n:'이야기 낱말',i:STORY},nat:{k:1,c:1,n:'낱말 쓰기',i:TP([['리본','ribbon'],['구두','shoe'],['딸기','berry'],['왕관','crown'],['사탕','candy'],['편지','mail'],['인형','doll'],['우산','umb'],['풍선','balloon'],['달님','moon'],['무지개','rainbow'],['케이크','cake'],['드레스','dress'],['목걸이','neck'],['꽃다발','flower'],['토끼','rabbit'],['나비','butterfly'],['고양이','cat'],['병아리','chick'],['물고기','fish']])},
 hard:{k:1,c:1,n:'헷갈리는 낱말',i:T('베개 찌개 낮잠 무릎 부엌 설거지 찾았다 햇볕 꽃잎 떡볶이 닭 흙 앉다 읽다 없다 많다 여덟 괜찮아'.split(' '))},
 sent:{k:1,c:1,n:'문장 쓰기',i:T(['고맙습니다.','생일 축하해!','엄마, 사랑해요.','나랑 같이 놀자!','우리 또 만나요.','할머니, 보고 싶어요.','오늘 참 즐거웠어요.','내 꿈은 화가예요.','꽃이 활짝 피었어요.','밤하늘에 별이 많아요.','친구에게 편지를 썼어요.','맛있는 케이크를 먹었어요.'])},
